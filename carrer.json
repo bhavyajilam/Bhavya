@@ -1,0 +1,163 @@
+{
+    "widgets": [
+        {
+            "x": 0,
+            "y": 0,
+            "type": "static-text",
+            "title": "Career Compass AI Welcome",
+            "width": 12,
+            "height": 7,
+            "content": "# 🧭 Career Compass AI — Your Personal Career Return Navigator\n\n**Welcome. You've taken the first step.**\n\nWhether your career break was for family, health, relocation, or any other reason — this is not a setback. It is experience. Career Compass AI is here to help you discover what you already have, what you need, and exactly where to go next.\n\n> **You are not starting over. You are building forward.**\n\n---\n\n### Your 12-Step Journey:\n1. 📝 Career Profile → 2. 🎯 Career Match → 3. ✨ Transferable Skills → 4. 📊 Skill Gap Map\n5. 🎯 Target Role → 6. 📅 90-Day Roadmap → 7. 🗓️ Weekly Schedule → 8. 📚 Learning Resources\n9. 🗂️ Portfolio Project → 10. 🎤 Interview Practice → 11. 📈 Readiness Score → 12. 💙 Recovery Plan\n\n**→ Fill in your Career Profile below to begin.**"
+        },
+        {
+            "x": 0,
+            "y": 7,
+            "type": "text-input",
+            "title": "Your Career Profile",
+            "width": 12,
+            "height": 7,
+            "placeholder": "Tell us about yourself. Include:\n• Your name and age range (e.g. 30–35)\n• Your highest education level\n• Your previous job title and responsibilities\n• How many years of work experience you have\n• How long your career break has been and the reason (optional)\n• Your career goal or dream role\n• Your preferred industry\n• Your preferred work arrangement (remote / hybrid / in-office)\n• How many hours per week you can dedicate to learning\n• Your monthly learning budget (in ₹ or $)\n• Any family or personal responsibilities that affect your schedule\n• Whether you have a laptop and internet access\n• Rate your technical confidence (1–5)\n• Rate your communication confidence (1–5)\n• Rate your interview confidence (1–5)\n• Your preferred learning style (videos / reading / practice / mix)",
+            "defaultValue": "My name is Priya. I am 32 years old. I have a Bachelor's degree. I worked as an HR Executive for 4 years, handling recruitment, employee engagement, payroll coordination, and HR reporting. I took a 5-year career break to raise my two children. I want to return to work in a hybrid or remote role. I can spend 8 hours per week on learning. My monthly budget is ₹3,000. I have a laptop and good internet. My technical confidence is 3/5, communication is 4/5, interview confidence is 3/5. I prefer learning through a mix of videos and practice."
+        },
+        {
+            "x": 0,
+            "y": 14,
+            "type": "inferred-text",
+            "title": "Career Match: Your 3 Best Career Paths",
+            "width": 12,
+            "height": 12,
+            "prompt": "Based on [Your Career Profile], analyze this person's background and recommend exactly 3 realistic career destinations. Format as a premium career coaching report.\n\nFor each career path, show:\n- Career Title with emoji\n- Match Percentage (bold, large)\n- Why it matches (bullet points referencing specific experience)\n- Existing skills that transfer directly\n- Skills that need development (2–3 items max)\n- Estimated learning time to job-ready\n- Expected entry-level outcome and salary range\n- Work-style compatibility (remote/hybrid/office)\n- Difficulty level (Easy / Moderate / Challenging)\n\nUse markdown with clear headings, separators, and visual structure.\n\nIMPORTANT RULES:\n- Never recommend a career simply because it is popular\n- Prioritize realistic transitions based on existing experience, constraints, budget, and available time\n- Do NOT treat the career break as a weakness\n- First show what she already has, then what she needs\n- Rank options by realistic fit, not prestige\n\nStart with: \"🎯 Based on your profile, here are your 3 best-matched career paths:\""
+        },
+        {
+            "x": 0,
+            "y": 26,
+            "type": "inferred-text",
+            "title": "Your Transferable Skills: You Are Not Starting from Zero",
+            "width": 12,
+            "height": 11,
+            "prompt": "Based on [Your Career Profile], create a comprehensive transferable skills analysis. This is the most important section — the user must feel empowered, not discouraged.\n\nFormat as a premium skills report with the heading:\n\"✨ You Are Not Starting from Zero\"\n\nAnalyze and list these skill categories:\n1. Technical Skills\n2. Communication Skills\n3. Leadership & People Management\n4. Problem-Solving & Decision Making\n5. Project & Task Coordination\n6. Domain Knowledge\n7. Stakeholder Management\n8. Hidden Transferable Skills (skills gained during career break — parenting, household management, community involvement)\n\nFor each skill, show:\n- Skill Name — Estimated Strength Percentage\n- Evidence from previous experience (specific, not generic)\n- How it transfers to target career paths\n\nUse a warm, empowering tone. Celebrate strengths. Never use phrases like \"despite your break\" or \"even though you were away.\"\n\nEnd with: \"Your Skills Summary — X skills identified that transfer directly to your target role.\""
+        },
+        {
+            "x": 0,
+            "y": 37,
+            "type": "inferred-text",
+            "title": "Skill Gap Map: What to Focus On",
+            "width": 12,
+            "height": 10,
+            "prompt": "Based on [Your Career Profile] and the career paths identified, create a skill gap analysis for the top recommended career path.\n\nShow a clear comparison table with columns: Skill | Current Level | Required Level | Gap | Priority\n\nFor each row, classify as:\n- ✅ Strong (no action needed)\n- 🟡 Developing (minor upskilling)\n- 🔴 High Priority Gap (focus here first)\n\nAfter the table, show:\n- Skills you already have that qualify you (list specific items)\n- Top 3 priority skills to develop (with brief reason for each)\n- Skills you can skip or defer (list specific items)\n\nKeep the gap list short and achievable. Do NOT list every possible skill. Prioritize only what matters for job readiness.\n\nEnd with: \"You do not need to learn everything. You need to learn the right things.\""
+        },
+        {
+            "x": 0,
+            "y": 47,
+            "type": "text-input",
+            "title": "Your Target Role",
+            "width": 12,
+            "height": 4,
+            "placeholder": "Based on the Career Match above, type your chosen target role. Example: HR Analytics Specialist, People Operations Manager, HR Business Partner",
+            "defaultValue": "HR Analytics Specialist"
+        },
+        {
+            "x": 0,
+            "y": 51,
+            "type": "inferred-text",
+            "title": "Your 90-Day Learning Roadmap",
+            "width": 12,
+            "height": 12,
+            "prompt": "Based on [Your Career Profile] and target role [Your Target Role], create a realistic, detailed 90-day learning plan.\n\nDivide into 3 phases:\n\n### 📅 Days 1–30: Foundation\n### 📅 Days 31–60: Practical Application\n### 📅 Days 61–90: Job Readiness\n\nFor each phase include:\n- Phase goal (1 sentence)\n- Weekly learning tasks (specific, not vague)\n- Estimated weekly hours (must match the stated available hours)\n- Key milestone at end of phase\n- Expected outcome\n\nCRITICAL RULES:\n- If user has 8 hours/week, plan for exactly 8 hours/week\n- If user has 4 hours/week, plan for 4 hours/week\n- Never exceed stated available time\n- Preserve family responsibilities and rest days\n- Budget must be respected — recommend free resources when budget is low\n- Make milestones tangible and measurable\n\nEnd with: \"📌 Your 90-Day Milestone: [describe specific achievement by Day 90]\""
+        },
+        {
+            "x": 0,
+            "y": 63,
+            "type": "inferred-text",
+            "title": "Your Weekly Learning Schedule",
+            "width": 12,
+            "height": 10,
+            "prompt": "Based on [Your Career Profile] and [Your Target Role], create a practical weekly learning schedule.\n\nFormat as a clear day-by-day schedule table:\n\n| Day | Focus | Activity | Hours |\n\nRules:\n- Total hours must match stated available hours per week\n- Include rest days (do not schedule every day)\n- Preserve family time\n- Vary activities (don't do only one topic all week)\n- Include portfolio project time\n- Include interview practice time\n\nAfter the table, add:\n- \"⏱️ Total weekly commitment: X hours\"\n- \"💡 Flexibility tip: [provide one practical tip for adjusting the schedule when life gets busy]\"\n- \"🎯 This week's priority: [identify the single most important task this week]\""
+        },
+        {
+            "x": 0,
+            "y": 73,
+            "type": "inferred-text",
+            "title": "Learning Resources: Curated for Your Budget and Goals",
+            "width": 12,
+            "height": 11,
+            "prompt": "Based on [Your Career Profile] and [Your Target Role], recommend the top 4–5 most relevant learning resources.\n\nFor each resource show:\n- 📚 Topic\n- Course/Resource Name and Type (video course / book / practice platform / community)\n- Provider (if known — e.g. Coursera, YouTube, Google, Microsoft)\n- 💰 Cost (free / paid — in ₹ or $ matching user's location)\n- ⏱️ Duration\n- 📊 Difficulty level\n- ✅ Skills gained\n- 🎯 Why recommended (specific to this user's profile)\n- 📈 Expected career outcome\n\nIMPORTANT:\n- Prioritize free or affordable options when budget is limited\n- Show maximum 5 resources — do not overwhelm\n- Clearly note: \"Note: Resource availability and pricing may vary. Verify before enrolling.\"\n- Prefer well-known platforms with verified content\n\nEnd with: \"💰 Estimated total investment: ₹X–₹Y for the full 90-day plan\""
+        },
+        {
+            "x": 0,
+            "y": 84,
+            "type": "inferred-text",
+            "title": "Your Portfolio Project: Proof of Learning",
+            "width": 12,
+            "height": 12,
+            "prompt": "Based on [Your Career Profile] and [Your Target Role], design one practical portfolio project the user can complete during her 90-day plan.\n\nStructure the output as:\n\n**🗂️ Project Title**\n**🎯 Business Problem it solves**\n**📋 Project Description** (2–3 sentences)\n**🛠️ Tools Needed** (match user's budget and access)\n**📂 Dataset Requirements** (free public datasets preferred)\n\n**📅 Step-by-Step Milestones:**\n1. Week 1–2: [describe specific task]\n2. Week 3–4: [describe specific task]\n3. Week 5–6: [describe specific task]\n4. Week 7–8: [describe specific task]\n\n**📦 Final Deliverable:** [describe what the user will produce]\n\n**📍d How to describe on resume:** [provide exact resume bullet point language]\n\n**✅ Project Checklist:**\n□ Step 1\n□ Step 2\n□ Step 3\n□ Step 4\n□ Step 5\n□ Add to portfolio/GitHub\n□ Prepare to explain in interview\n\nEnd with: \"This project demonstrates [list the specific skills] to a hiring manager.\""
+        },
+        {
+            "x": 0,
+            "y": 96,
+            "type": "text-input",
+            "title": "Interview Practice: Your Answer",
+            "width": 12,
+            "height": 7,
+            "isOptional": true,
+            "placeholder": "Choose one of the interview questions below and type your answer here. The AI coach will evaluate your response and give you feedback.\n\nInterview Questions:\n1. [Technical] Walk me through how you would analyze employee attrition data.\n2. [Behavioral] Tell me about a time you managed a challenging stakeholder situation.\n3. [Career Break] You have a career break. How have you stayed current and what did you learn during this time?\n4. [Experience] What was your most significant achievement in your previous role?\n5. [Transition] Why are you moving into this new career direction?\n\nPaste the question number and your answer below. Example:\nQ3: I took a career break to raise my two children..."
+        },
+        {
+            "x": 0,
+            "y": 103,
+            "type": "inferred-text",
+            "title": "Interview Coach: Your Personalized Feedback",
+            "width": 12,
+            "height": 12,
+            "prompt": "Based on [Your Career Profile] and [Your Target Role], evaluate the interview answer provided in [Interview Practice: Your Answer].\n\nFirst, identify which of the 5 question types was answered:\n1. Technical question\n2. Behavioral question\n3. Career-break question\n4. Previous-experience question\n5. Career-transition question\n\nThen evaluate the answer on:\n- ✅ Relevance (0–10): Does it answer the question?\n- 💬 Clarity (0–10): Is it clear and easy to follow?\n- 💪 Confidence (0–10): Does it sound confident, not apologetic?\n- 📐 Structure (0–10): Does it use a clear structure (e.g. STAR method)?\n- 🎯 Technical Accuracy (0–10): Is the content correct for the role?\n\nShow an overall score: X / 50\n\nThen provide:\n**What worked well:** [identify 2–3 specific strengths]\n**What to improve:** [provide 2–3 specific suggestions]\n**Suggested improved answer:** [write a rewritten version of the answer]\n\nFor career-break questions specifically:\n- Coach the user to present the break confidently and professionally\n- Never suggest apologizing for the break\n- Reframe the break as experience gained (parenting equals project management, multitasking, resource allocation, negotiation)\n\nEnd with: \"💡 Interview Tip: [share one specific tip for this type of question]\"",
+            "isOptional": true
+        },
+        {
+            "x": 0,
+            "y": 115,
+            "type": "inferred-text",
+            "title": "Your Career Readiness Score",
+            "width": 12,
+            "height": 11,
+            "prompt": "Based on [Your Career Profile] and [Your Target Role], calculate a career readiness score from 0 to 100.\n\nScore the user on these 7 dimensions (each out of roughly 14 points):\n1. Technical Skills\n2. Portfolio and Proof of Learning\n3. Resume and LinkedIn\n4. Interview Readiness\n5. Communication Skills\n6. Networking\n7. Job Application Readiness\n\nShow the output as:\n\n**🎯 Career Readiness Score: XX / 100**\n\nThen a breakdown table:\n| Dimension | Score | Status |\n|---|---|---|\n\nUse these status labels: ✅ Strong | 🟡 Developing | 🔴 Needs Focus\n\nThen show:\n**✅ Your Strengths:**\n- [strength 1]\n- [strength 2]\n- [strength 3]\n\n**🔴 Priority Areas:**\n- [area 1]\n- [area 2]\n- [area 3]\n\n**🚀 Your Next 3 Actions:**\n1. [Specific, immediate, achievable action]\n2. [Specific, immediate, achievable action]\n3. [Specific, immediate, achievable action]\n\nEnd with: \"📈 With consistent effort over 90 days, your readiness score can reach [a higher specific score like 90 or higher].\""
+        },
+        {
+            "x": 0,
+            "y": 126,
+            "type": "select",
+            "title": "Recovery Mode: What Happened",
+            "width": 12,
+            "height": 2,
+            "options": [
+                "I had less time than expected",
+                "Family responsibilities increased",
+                "The topic felt too difficult",
+                "I lost motivation",
+                "I missed several days or weeks",
+                "I am ahead of schedule and want to accelerate"
+            ],
+            "isOptional": true,
+            "placeholder": "Select what happened with your progress",
+            "defaultValue": "I had less time than expected"
+        },
+        {
+            "x": 0,
+            "y": 128,
+            "type": "inferred-text",
+            "title": "Recovery Plan: We Adjusted Your Plan",
+            "width": 12,
+            "height": 12,
+            "prompt": "Based on [Your Career Profile], [Your Target Role], and the recovery reason selected in [Recovery Mode: What Happened], create an empathetic, practical recovery plan.\n\nStart with a warm, non-judgmental opening message such as:\n\"You have not failed. Life happened, and that is completely normal. Here is your adjusted plan.\"\n\nThen:\n1. Acknowledge the specific challenge selected\n2. Recalculate available hours if needed\n3. Create a revised weekly schedule (reduced, not overwhelming)\n4. Identify which 90-day milestones to adjust or extend\n5. Show the new target date\n\nFormat:\n**📅 Original Plan:** X hours/week, target: Day 90\n**📅 Revised Plan:** Y hours/week, new target: Day [adjusted number]\n\nShow a revised weekly schedule table.\n\nThen:\n**📙 Remember:**\n- Missing days is normal. Progress is not always linear.\n- Your skills and strengths have not disappeared.\n- Every hour you invest moves you forward.\n\nIf \"I am ahead of schedule\" is selected, celebrate and provide an accelerated plan instead.\n\nEnd with: \"🌟 Your comeback starts now — one hour at a time.\"",
+            "isOptional": true
+        },
+        {
+            "x": 0,
+            "y": 140,
+            "type": "inferred-text",
+            "title": "Your Career Action Summary",
+            "width": 12,
+            "height": 10,
+            "prompt": "Based on [Your Career Profile] and [Your Target Role], create a final motivating career action summary.\n\nShow:\n\n**🎯 Your First Career Action Today:**\nProvide one specific, immediate, achievable action the user can take today. For example: Complete your first 30-minute SQL practice session on W3Schools SQL today.\n\n**📦 Evidence You Are Building:**\nShow a checklist of progress milestones:\n✓ Career profile completed\n✓ Target role identified\n✓ Transferable skills mapped\n✓ Skill gaps prioritized\n✓ 90-day plan created\n✓ Weekly schedule set\n✓ Learning resources selected\n✓ Portfolio project defined\n✓ Interview practice started\n✓ Career readiness score calculated\n\n**💌 A Message for You:**\nWrite a warm, specific, personal 3–4 sentence closing message that references the user's actual profile. Acknowledge the courage it takes to return. Affirm her existing strengths. Give her confidence in her next step.\n\nEnd with bold text:\n**\"You are not starting over. You are building on the experience, resilience, and strength you have already earned.\"**"
+        }
+    ]
+}
